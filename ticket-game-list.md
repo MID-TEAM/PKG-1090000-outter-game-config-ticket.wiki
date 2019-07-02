@@ -21,3 +21,4 @@
 |17|GUANGXIF3|廣西快3||
 |18|JILINF3|吉林快3||
 |19|HENANF3|河南快3||
+|20|AUSTRALIA5|澳洲幸運5||
